@@ -1,0 +1,26 @@
+Source: synex-cleaner
+Section: admin
+Priority: optional
+Maintainer: Synex Team <root@synex.ar>
+Rules-Requires-Root: no
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://synex.ar
+
+Package: synex-cleaner
+Architecture: all
+Depends:
+ ${misc:Depends},
+ python3,
+ python3-gi,
+ gir1.2-gtk-4.0,
+ gir1.2-adw-1,
+ gettext-base,
+ pkexec,
+ systemd
+Recommends:
+ xz-utils
+Description: Synex Cleaner (system maintenance tool)
+ Synex Cleaner provides a GTK4/libadwaita GUI and CLI to perform safe system
+ maintenance tasks (APT cache, journald retention policy, coredumps, rotated logs),
+ with scheduling via systemd timer.

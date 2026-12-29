@@ -1,0 +1,11 @@
+#!/bin/sh
+set -e
+
+case "$1" in
+  configure)
+    systemctl daemon-reload >/dev/null 2>&1 || true
+    # NO enable timer by default; user decides via GUI/CLI schedule --apply
+  ;;
+esac
+
+exit 0

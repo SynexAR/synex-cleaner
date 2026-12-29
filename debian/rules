@@ -1,0 +1,15 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	# nothing to build
+
+override_dh_auto_install:
+	# Install the staged filesystem tree (usr/, etc/, lib/) into package dir
+	mkdir -p debian/synex-cleaner
+	rsync -a --delete \
+	  --exclude '/debian/' \
+	  --exclude '/build.sh' \
+	  ./ debian/synex-cleaner/

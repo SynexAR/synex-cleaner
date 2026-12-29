@@ -1,0 +1,15 @@
+synex-cleaner (1.0.1) synex; urgency=medium
+
+  * Added configurable APT cache cleanup mode.
+  * Added support for selecting between APT autoclean and full clean from the GUI.
+  * Extended policy handling to persist APT_CACHE_MODE in synex-cleaner.conf.
+  * Fixed development backend detection so the GUI prefers the local development
+    backend before the installed /usr/bin/synex-cleaner.
+
+ -- Synex Team <root@synex.ar>  Thu, 11 Jun 2026 20:30:00 -0300
+
+synex-cleaner (1.0.0) unstable; urgency=medium
+
+  * Initial release.
+
+ -- Synex Team <root@synex.ar>  Thu, 05 Mar 2026 23:00:00 -0300

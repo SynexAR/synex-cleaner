@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Synex Cleaner
+Comment=System cleanup and maintenance
+Comment[es]=Limpieza y mantenimiento del sistema
+Exec=synex-cleaner-gui
+Icon=synex-cleaner-gui
+StartupWMClass=ar.synex.cleaner
+Terminal=false
+Type=Application
+Categories=System;Utility;
